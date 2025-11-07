@@ -28,7 +28,7 @@ const testCases = [
 
 describe('simpleCalculator', () => {
   test.each(testCases)(
-    'should add two numbers',
+    'should do basic math operations',
     ({ a, b, action, expected }) => {
       const input = {
         a,
